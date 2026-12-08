@@ -162,7 +162,7 @@ export class ModelViewer {
     preset: 'iso',
     wireframe: false,
     grid: true,
-    axes: true,
+    axes: false,
     bounds: false,
     autorotate: false,
     lighting: 'studio',
@@ -251,7 +251,7 @@ export class ModelViewer {
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping
     this.renderer.toneMappingExposure = 1
     this.renderer.outputColorSpace = THREE.SRGBColorSpace
-    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap
+    this.renderer.shadowMap.type = THREE.PCFShadowMap
     this.renderer.domElement.className = 'viewer-canvas'
     this.renderer.domElement.setAttribute('aria-label', '3D model viewport')
 

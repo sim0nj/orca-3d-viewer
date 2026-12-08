@@ -1,0 +1,7 @@
+.orca/
+build/node_modules/
+build/.stage-editor*/
+build/.previous-editor/
+build/.build.lock
+node_modules/
+.DS_Store

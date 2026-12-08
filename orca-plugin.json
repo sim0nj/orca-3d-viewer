@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "viewer-3d",
+  "name": "3D Model Viewer",
+  "version": "0.1.0",
+  "description": "View and inspect 3D models (.glb, .gltf, .obj, .stl, .ply, .fbx, .dae, .3mf) directly in Orca's editor tab.",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "capabilities": [],
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "model-3d",
+        "title": "3D Viewer",
+        "icon": "images/icon.png",
+        "extensions": [".glb", ".gltf", ".obj", ".stl", ".ply", ".fbx", ".dae", ".3mf"],
+        "entry": "editor/index.html",
+        "priority": "default",
+        "contentKind": "bytes",
+        "frame": "isolated"
+      }
+    ]
+  }
+}

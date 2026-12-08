@@ -1,0 +1,11 @@
+{
+  "name": "viewer-3d-build",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "esbuild": "^0.25.0",
+    "three": "^0.187.0",
+    "typescript": "^5.7.0"
+  }
+}

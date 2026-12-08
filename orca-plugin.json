@@ -4,6 +4,7 @@
   "name": "3D Model Viewer",
   "version": "0.1.0",
   "description": "View and inspect 3D models (.glb, .gltf, .obj, .stl, .ply, .fbx, .dae, .3mf) directly in Orca's editor tab.",
+  "repository": "https://github.com/sim0nj/orca-3d-viewer",
   "license": "MIT",
   "icon": "images/icon.png",
   "engines": {

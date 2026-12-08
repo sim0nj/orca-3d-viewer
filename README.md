@@ -11,6 +11,14 @@ An Orca custom editor for 3D models: open a `.glb`, `.gltf`, `.obj`, `.stl`, `.p
   animation, a camera move, a resize, a theme or a toggle), and stops completely while the tab is
   hidden.
 
+## Install
+
+```sh
+orca plugin install sim0nj/orca-3d-viewer
+```
+
+Orca will print the exact access (`sandboxed-ui`, no capabilities, read-only custom editor) and an `--approve` command to confirm installation.
+
 ## What you can do
 
 | | |
